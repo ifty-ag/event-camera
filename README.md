@@ -2,8 +2,7 @@
 
 Guests scan a QR code, take photos in their phone browser, and every photo shows up in a shared gallery. No app or sign-up is needed for guests.
 
-- `index.html`: the camera and gallery page guests use
-- `qr.html`: a printable QR code poster for the event
+- `index.html`: the whole site, with three tabs: **Camera** (take or pick photos), **Gallery** (everyone's photos) and **QR code** (a poster to show or print)
 - `config.js`: your settings (event name and Cloudinary details)
 
 The site is hosted on GitHub Pages. Photos are stored in Cloudinary, because GitHub Pages can't receive uploads.
@@ -17,7 +16,7 @@ The site is hosted on GitHub Pages. Photos are stored in Cloudinary, because Git
    - Save, and copy the preset's **name**.
 3. **Allow the gallery list.** Go to Settings, then Security. Under **Restricted image types**, untick **Resource list**, and save. Without this, uploads work but the gallery stays empty.
 4. **Edit `config.js`.** Fill in `eventName`, `cloudName` and `uploadPreset`, and commit the change. The site updates in a minute or two.
-5. **Print the poster.** Open `qr.html` on the live site and tap **Print poster**.
+5. **Print the poster.** Open the live site, go to the **QR code** tab, and tap **Print poster**. You can also show that tab on a screen at the event.
 
 Cloudinary's menus can change. If a setting isn't where these steps say, search Cloudinary's help for "unsigned upload preset" and "resource list".
 
